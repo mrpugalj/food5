@@ -14,7 +14,7 @@ const FREE_DELIVERY = 499;
 const SUB_DISCOUNT = 10;
 
 const CATEGORIES = [
-  {id:'millets',  name:'Millets & Health Mix', img:'images/health-mix-drink.jpg'},
+  {id:'millets',  name:'Millets & Health Mix', img:'images/ragi-choco-porridge.jpg'},
   {id:'breakfast',name:'Millet Breakfast',     img:'images/millet-muesli.jpg'},
   {id:'nuts',     name:'Dry Fruits & Seeds',   img:'images/dry-fruits.jpg'},
   {id:'bowls',    name:'Fresh Healthy Bowls',  img:'images/salad-bowl.jpg'},
@@ -24,11 +24,11 @@ const CATEGORIES = [
 
 // id must be unique. mrp is optional (shows as strike-through price)
 const PRODUCTS = [
-  {id:'p1', cat:'millets',  name:'Multi-Millet Health Mix',          size:'500 g',  price:299, mrp:349, img:'images/health-mix-drink.jpg', featured:true, tag:'Bestseller',
+  {id:'p1', cat:'millets',  name:'Multi-Millet Health Mix',          size:'500 g',  price:299, mrp:349, img:'images/ragi-choco-porridge.jpg', featured:true, tag:'Bestseller',
    desc:'Roasted ragi, bajra, jowar, foxtail millet, sprouted green gram, almonds and cardamom. Mix with warm milk or water for a filling drink.'},
   {id:'p2', cat:'millets',  name:'Ragi Choco Millet Porridge Mix',   size:'400 g',  price:249, mrp:289, img:'images/ragi-choco-porridge.jpg', featured:true, tag:'Kids love it',
    desc:'Sprouted ragi with cocoa and jaggery. Ready in 5 minutes – top with banana and nuts.'},
-  {id:'p3', cat:'millets',  name:'Sprouted Ragi Malt',               size:'500 g',  price:219, img:'images/health-mix-drink.jpg',
+  {id:'p3', cat:'millets',  name:'Sprouted Ragi Malt',               size:'500 g',  price:219, img:'images/ragi-choco-porridge.jpg',
    desc:'Stone-ground sprouted finger millet. Rich in calcium and iron. No sugar added.'},
   {id:'p4', cat:'breakfast',name:'Millet Muesli – Berries & Nuts',   size:'400 g',  price:329, mrp:379, img:'images/millet-muesli.jpg', featured:true,
    desc:'Millet flakes, oats, almonds and dried berries. Add milk, curd or fruit.'},
@@ -60,7 +60,7 @@ const PRODUCTS = [
 
 // Monthly subscription plans
 const PLANS = [
-  {id:'s1', name:'Health Mix Monthly Pack', price:799, per:'month', img:'images/health-mix-drink.jpg',
+  {id:'s1', name:'Health Mix Monthly Pack', price:799, per:'month', img:'images/ragi-choco-porridge.jpg',
    note:'Delivered once a month',
    items:['Multi-Millet Health Mix 500 g','Millet Muesli 400 g','Dry Fruits & Nuts Mix 250 g','Chia Seeds 200 g','Save ₹377 every month']},
   {id:'s2', name:'Daily Fresh Bowl Plan', price:3499, per:'month', img:'images/salad-bowl.jpg', popular:true,
